@@ -1,0 +1,5 @@
+pymosquitto
+pyserial
+pytest
+mock
+
